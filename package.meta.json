@@ -1,0 +1,25 @@
+{
+  "description": "Memecoin API for Python: 88 endpoints for pump.fun and every launchpad. New tokens, bonding curves, holders, bundles, snipers, dev history, rug checks, wallet PnL, trending. Standard library only. memecoinapi.com",
+  "keywords": [
+    "memecoin-api",
+    "memecoin",
+    "python",
+    "python-sdk",
+    "pumpfun",
+    "pump-fun",
+    "solana",
+    "solana-api",
+    "crypto-api",
+    "sdk",
+    "pumpfun-api",
+    "bonding-curve",
+    "rug-check",
+    "token-holders",
+    "trading-bot",
+    "memecoin-trading",
+    "pandas",
+    "jupyter",
+    "web3",
+    "crypto"
+  ]
+}

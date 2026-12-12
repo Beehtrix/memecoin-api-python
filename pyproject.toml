@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "memecoin-api"
+version = "1.0.0"
+description = "Python client for memecoinapi.com: pump.fun launches, bonding curves, holders, bundles, dev history, rug checks, wallet PnL and trending memecoins."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+keywords = ["memecoin", "memecoin-api", "pumpfun", "pump-fun", "solana", "crypto", "api", "sdk", "trading-bot", "rug-check"]
+classifiers = ["Programming Language :: Python :: 3", "License :: OSI Approved :: MIT License", "Topic :: Office/Business :: Financial :: Investment"]
+
+[project.urls]
+Homepage = "https://memecoinapi.com"
+Source = "https://github.com/blixtrade/memecoin-api-python"
+
+[tool.setuptools]
+packages = ["memecoin_api"]
