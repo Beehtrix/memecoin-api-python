@@ -7,7 +7,7 @@ name = "memecoin-api"
 version = "1.0.0"
 description = "Python client for memecoinapi.com: pump.fun launches, bonding curves, holders, bundles, dev history, rug checks, wallet PnL and trending memecoins."
 readme = "README.md"
-requires-python = ">=3.8"
+requires-python = ">=3.9"
 license = { text = "MIT" }
 keywords = ["memecoin", "memecoin-api", "pumpfun", "pump-fun", "solana", "crypto", "api", "sdk", "trading-bot", "rug-check"]
 classifiers = ["Programming Language :: Python :: 3", "License :: OSI Approved :: MIT License", "Topic :: Office/Business :: Financial :: Investment"]
