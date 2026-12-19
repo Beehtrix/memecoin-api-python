@@ -6,7 +6,7 @@ Python client for **[memecoinapi.com](https://memecoinapi.com)**: 88 endpoints f
   <a href="https://memecoinapi.com/keys"><b>Get an API key &rarr;</b></a> &middot; <a href="https://memecoinapi.com/endpoints/">All endpoints</a> &middot; <a href="https://github.com/blixtrade/memecoin-api">JavaScript SDK</a>
 </p>
 
-[![CI](https://github.com/blixtrade/memecoin-api-python/actions/workflows/test.yml/badge.svg)](https://github.com/blixtrade/memecoin-api-python/actions/workflows/test.yml) [![GitHub stars](https://img.shields.io/github/stars/blixtrade/memecoin-api-python?style=flat&color=14f195)](https://github.com/blixtrade/memecoin-api-python/stargazers) [![Good first issues](https://img.shields.io/github/issues/blixtrade/memecoin-api-python/good%20first%20issue?label=good%20first%20issues&color=7c3aed)](https://github.com/blixtrade/memecoin-api-python/labels/good%20first%20issue) ![Python 3.9+](https://img.shields.io/badge/python-%E2%89%A53.9-3776AB) ![Dependencies: 0](https://img.shields.io/badge/dependencies-0-2ea44f) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![PyPI](https://img.shields.io/pypi/v/memecoin-api?color=14f195)](https://pypi.org/project/memecoin-api/) [![CI](https://github.com/blixtrade/memecoin-api-python/actions/workflows/test.yml/badge.svg)](https://github.com/blixtrade/memecoin-api-python/actions/workflows/test.yml) [![GitHub stars](https://img.shields.io/github/stars/blixtrade/memecoin-api-python?style=flat&color=14f195)](https://github.com/blixtrade/memecoin-api-python/stargazers) [![Good first issues](https://img.shields.io/github/issues/blixtrade/memecoin-api-python/good%20first%20issue?label=good%20first%20issues&color=7c3aed)](https://github.com/blixtrade/memecoin-api-python/labels/good%20first%20issue) ![Python 3.9+](https://img.shields.io/badge/python-%E2%89%A53.9-3776AB) ![Dependencies: 0](https://img.shields.io/badge/dependencies-0-2ea44f) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 <p align="center">
   <img src="assets/demo.svg" alt="memecoin-api-python demo" width="820">
@@ -15,7 +15,7 @@ Python client for **[memecoinapi.com](https://memecoinapi.com)**: 88 endpoints f
 ## Install
 
 ```bash
-pip install git+https://github.com/blixtrade/memecoin-api-python
+pip install memecoin-api
 export MEMECOINAPI_KEY=c2a_your_key
 ```
 
