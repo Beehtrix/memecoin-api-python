@@ -6,7 +6,11 @@ Python client for **[memecoinapi.com](https://memecoinapi.com)**: 88 endpoints f
   <a href="https://memecoinapi.com/keys"><b>Get an API key &rarr;</b></a> &middot; <a href="https://memecoinapi.com/endpoints/">All endpoints</a> &middot; <a href="https://github.com/blixtrade/memecoin-api">JavaScript SDK</a>
 </p>
 
-![license](https://img.shields.io/badge/license-MIT-green) ![python](https://img.shields.io/badge/python-3.9%2B-blue) ![deps](https://img.shields.io/badge/dependencies-0-brightgreen)
+[![CI](https://github.com/blixtrade/memecoin-api-python/actions/workflows/test.yml/badge.svg)](https://github.com/blixtrade/memecoin-api-python/actions/workflows/test.yml) [![GitHub stars](https://img.shields.io/github/stars/blixtrade/memecoin-api-python?style=flat&color=14f195)](https://github.com/blixtrade/memecoin-api-python/stargazers) [![Good first issues](https://img.shields.io/github/issues/blixtrade/memecoin-api-python/good%20first%20issue?label=good%20first%20issues&color=7c3aed)](https://github.com/blixtrade/memecoin-api-python/labels/good%20first%20issue) ![Python 3.9+](https://img.shields.io/badge/python-%E2%89%A53.9-3776AB) ![Dependencies: 0](https://img.shields.io/badge/dependencies-0-2ea44f) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+<p align="center">
+  <img src="assets/demo.svg" alt="memecoin-api-python demo" width="820">
+</p>
 
 ## Install
 
@@ -57,6 +61,14 @@ pandas, Jupyter, trading bots, Telegram and Discord bots, Django, FastAPI. No re
 - [memecoin-price](https://github.com/blixtrade/memecoin-price)
 - [pumpfun-creator-fees](https://github.com/blixtrade/pumpfun-creator-fees)
 - [memecoin-launchpad-tracker](https://github.com/blixtrade/memecoin-launchpad-tracker)
+
+## Contributing
+
+Zero runtime dependencies and a fast offline test suite (`python -m unittest discover -s tests` — no API key required).
+
+- Browse open **[good first issues](https://github.com/blixtrade/memecoin-api-python/labels/good%20first%20issue)** or **[all open Blix Trade issues](https://github.com/search?q=org%3Ablixtrade+is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22&type=issues)**.
+- Comment on an issue to claim it, then open a PR (see [CONTRIBUTING.md](https://github.com/blixtrade/.github/blob/main/CONTRIBUTING.md)).
+- Merged PR contributors are credited in release notes, listed on the [@blixtrade org profile](https://github.com/blixtrade), and invited as community org members.
 
 ## License
 
