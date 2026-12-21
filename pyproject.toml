@@ -18,3 +18,6 @@ Source = "https://github.com/blixtrade/memecoin-api-python"
 
 [tool.setuptools]
 packages = ["memecoin_api"]
+
+[tool.setuptools.package-data]
+memecoin_api = ["py.typed", "*.pyi"]
